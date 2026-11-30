@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 3. Переключение светлой и темной темы
+    // 3. Переключение светлой и темной темыdcwscsfc
     if (localStorage.getItem('theme') === 'light') {
         document.body.classList.add('light-theme');
         themeToggle.textContent = '🌙';
